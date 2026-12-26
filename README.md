@@ -7,5 +7,5 @@
 4. What tools do I use?
    I primarily use Python, Go, and C++ for Backend Development, Vite and React.js for Frontend 
 5. How to reach me?
-   I can be contacted through my personal email: @ahmadrino.muchtar@gmail.com
+   I can be contacted through my personal email: ahmadrino.muchtar@gmail.com
    I will respond to personal inquiries between 1-2 business days 
