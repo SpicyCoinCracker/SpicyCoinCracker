@@ -1,16 +1,11 @@
-## Hi there 👋
+## About Me
 
-<!--
-**SpicyCoinCracker/SpicyCoinCracker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+1. Who am I?
+   I am a 3rd Year Undergraduate majoring in Informatics, currently enrolled in the Bandung Institute of Technology(ITB).
+3. What am I working on?
+   I am currently interested in Web Development and Data Science
+4. What tools do I use?
+   I primarily use Python, Go, and C++ for Backend Development, Vite and React.js for Frontend 
+5. How to reach me?
+   I can be contacted through my personal email: @ahmadrino.muchtar@gmail.com
+   I will respond to personal inquiries between 1-2 business days 
